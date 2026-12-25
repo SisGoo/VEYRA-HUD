@@ -2,7 +2,7 @@
 
 # VEYRA® HUD 1.0.3
 
-**INSTALLER FIX · MuzTox Software**
+**MuzTox Software**
 
 ![Windows](https://img.shields.io/badge/Windows-10%2F11%20x64-237A50?style=for-the-badge&logo=windows&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.0.3-237A50?style=for-the-badge)
