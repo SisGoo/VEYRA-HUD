@@ -1,3 +1,5 @@
+<p align="center"><img src="VEYRA-HUD.webp" alt="VEYRA HUD" width="160"></p>
+
 # VEYRA® HUD 1.0.3
 
 **INSTALLER FIX · MuzTox Software**
@@ -21,7 +23,14 @@
 
 ## Скачивание
 
-Установщик и Portable-версия готовятся к публикации в разделе Releases.
+[![Скачать EXE](https://img.shields.io/badge/СКАЧАТЬ-EXE-237A50?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SisGoo/VEYRA-HUD/releases/latest/download/VeyraHUD-Setup-x64.exe) [![Portable ZIP](https://img.shields.io/badge/PORTABLE-ZIP-237A50?style=for-the-badge&logo=files&logoColor=white)](https://github.com/SisGoo/VEYRA-HUD/releases/latest/download/VeyraHUD-Portable-x64.zip)
+
+[Все релизы и SHA-256](https://github.com/SisGoo/VEYRA-HUD/releases/latest) · Windows 10/11 x64.
+
+- EXE — установка или обновление.
+- ZIP — распаковать и запустить VeyraHUD.exe.
+
+GitHub автоматически добавляет архивы «Source code» — в них только публичная документация и графика, не исходники приложения.
 
 ## Быстрый старт
 
@@ -35,6 +44,20 @@
 
 Windows 10/11 x64. Поддерживаются события Direct3D 9 и DXGI через ETW. Vulkan и OpenGL напрямую не поддерживаются. Эксклюзивный полноэкранный режим может скрывать панель. Для температуры и мощности CPU необходим отдельно запущенный Libre Hardware Monitor с WMI; он не входит в комплект. Сборка без цифровой подписи. Перед запуском проверяйте источник и SHA-256.
 
+## Интерфейс
+
+> Адаптированные иллюстрации на основе оригинальных скриншотов v1.0.1: обозначения версии обновлены до v1.0.3. Это не новые скриншоты работающей сборки; прочие элементы интерфейса, включая описание старого обновления, сохранены.
+
+![Активный оверлей](Active.png)
+
+| Dark Cyberpunk | Dark Liquid Glass |
+| --- | --- |
+| ![Dark Cyberpunk](Dark-Cyberpunk.png) | ![Dark Liquid Glass](Dark-Liquid-Glass.png) |
+| **Futuristic HUD** | **Industrial Gaming** |
+| ![Futuristic HUD](Futuristic-HUD.png) | ![Industrial Gaming](Industrial-Gaming.png) |
+| **Дизайн** | **О программе** |
+| ![Дизайн](Design.png) | ![О программе](About.png) |
+
 ## Социальные сети
 
 [![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-237A50?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@simavente)
@@ -46,3 +69,4 @@ Windows 10/11 x64. Поддерживаются события Direct3D 9 и DXG
 **VEYRA® — SOFTWARE BY MUZTOX. © 2026 MuzTox Software**
 
 Исходный код приложения закрыт.
+
